@@ -96,6 +96,9 @@ Resultado da consulta da tabela `historico_filmes`, demonstrando o registro auto
 
 **Print do resultado:**
 
+<img width="1114" height="262" alt="image" src="https://github.com/user-attachments/assets/3378b677-d454-4857-8cc0-7d791a45c096" />
+
+
 ![Histórico de alterações](prints/historico-filmes.png)
 
 ## ▶️ Como executar o projeto
